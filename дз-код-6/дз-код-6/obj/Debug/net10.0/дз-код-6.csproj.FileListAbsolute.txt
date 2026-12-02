@@ -1,0 +1,15 @@
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\дз-код-6\дз-код-6\дз-код-6\bin\Debug\net10.0\дз-код-6.exe
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\дз-код-6\дз-код-6\дз-код-6\bin\Debug\net10.0\дз-код-6.deps.json
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\дз-код-6\дз-код-6\дз-код-6\bin\Debug\net10.0\дз-код-6.runtimeconfig.json
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\дз-код-6\дз-код-6\дз-код-6\bin\Debug\net10.0\дз-код-6.dll
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\дз-код-6\дз-код-6\дз-код-6\bin\Debug\net10.0\дз-код-6.pdb
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\дз-код-6\дз-код-6\дз-код-6\obj\Debug\net10.0\дз-код-6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\дз-код-6\дз-код-6\дз-код-6\obj\Debug\net10.0\дз-код-6.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\дз-код-6\дз-код-6\дз-код-6\obj\Debug\net10.0\дз-код-6.AssemblyInfo.cs
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\дз-код-6\дз-код-6\дз-код-6\obj\Debug\net10.0\дз-код-6.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\дз-код-6\дз-код-6\дз-код-6\obj\Debug\net10.0\дз-код-6.dll
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\дз-код-6\дз-код-6\дз-код-6\obj\Debug\net10.0\refint\дз-код-6.dll
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\дз-код-6\дз-код-6\дз-код-6\obj\Debug\net10.0\дз-код-6.pdb
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\дз-код-6\дз-код-6\дз-код-6\obj\Debug\net10.0\дз-код-6.genruntimeconfig.cache
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\дз-код-6\дз-код-6\дз-код-6\obj\Debug\net10.0\ref\дз-код-6.dll
+C:\Users\PC\Desktop\Partfolio-2\course-1\homeworks\ДЗ-------\дз-код-6\дз-код-6\дз-код-6\obj\Debug\net10.0\дз-код-6.csproj.Up2Date
